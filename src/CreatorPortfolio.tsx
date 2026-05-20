@@ -400,7 +400,7 @@ export default function Portfolio() {
       {/* ── HERO ── */}
       <section
         id="about"
-        style={{ maxWidth: 1200, margin: "0 auto", padding: "120px 24px 80px" }}
+        style={{ maxWidth: 1200, margin: "0 auto", padding: "60px 24px 80px" }}
       >
         <div
           className="hero-grid"
@@ -917,86 +917,6 @@ export default function Portfolio() {
             ))}
           </div>
         </div>
-      </section>
-
-      {/* ── BRANDS ── */}
-      <section
-        style={{ maxWidth: 1200, margin: "0 auto", padding: "100px 24px" }}
-      >
-        <div style={{ marginBottom: 60, textAlign: "center" }}>
-          <p
-            className="sans"
-            style={{
-              fontSize: 11,
-              letterSpacing: "0.14em",
-              textTransform: "uppercase",
-              color: css.accent,
-              marginBottom: 16,
-            }}
-          >
-            Trusted By
-          </p>
-          <h2
-            className="serif"
-            style={{
-              fontSize: "clamp(36px, 4vw, 56px)",
-              fontWeight: 300,
-              fontStyle: "italic",
-            }}
-          >
-            Brands I've worked with.
-          </h2>
-        </div>
-
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "center",
-            gap: 16,
-          }}
-        >
-          {BRANDS.map((brand, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.08 }}
-              style={{
-                border: `1px solid ${css.border}`,
-                borderRadius: 4,
-                padding: "18px 32px",
-                background: css.surface,
-              }}
-            >
-              <span
-                className="serif"
-                style={{
-                  fontSize: 20,
-                  fontWeight: 300,
-                  color: css.accent,
-                  letterSpacing: "0.03em",
-                }}
-              >
-                {brand}
-              </span>
-            </motion.div>
-          ))}
-        </div>
-
-        <p
-          className="sans"
-          style={{
-            textAlign: "center",
-            marginTop: 48,
-            fontSize: 13,
-            color: css.muted,
-            letterSpacing: "0.06em",
-          }}
-        >
-          & more growing every month.
-        </p>
       </section>
 
       {/* ── CONTACT ── */}
