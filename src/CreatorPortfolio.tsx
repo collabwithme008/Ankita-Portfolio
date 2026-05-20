@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, useInView, animate } from "framer-motion";
-import Sitting from "./assets/HOUSE_SIT.jpg";
+import Sitting from "./assets/SITTING-IN-HOUSE.jpg";
 import IceCream from "./assets/ICE_CREAM.jpg";
 
 // ── Types ─────────────────────────────────────────────────────────────────────
