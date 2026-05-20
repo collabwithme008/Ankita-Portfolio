@@ -102,15 +102,6 @@ const REELS: Reel[] = [
   },
 ];
 
-const BRANDS = [
-  "SBCrestoria",
-  "Vadilal",
-  "Gezsociteyy",
-  "Crunch and Vibe",
-  "Jeeman Restaurant",
-  "Teeza Makeovers",
-];
-
 const NICHES = [
   "Real Estate",
   "Food & Beverage",
