@@ -95,9 +95,9 @@ const REELS: Reel[] = [
     views: "55K",
   },
   {
-    title: "Dinning",
-    cat: "Events & Lifestyle",
-    url: "/videos/Restaurant.mp4",
+    title: "Skin Care",
+    cat: "Beauty Products",
+    url: "/videos/Moody.mp4",
     views: "4K",
   },
 ];
