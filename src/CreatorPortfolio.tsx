@@ -1,7 +1,11 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, useInView, animate } from "framer-motion";
-import Sitting from "./assets/SITTING-IN-HOUSE.jpg";
-import IceCream from "./assets/ICE_CREAM.jpg";
+import Stack from "./Stack";
+import ICE_CREAME from "./assets/ICE_CREAM.jpg";
+import SITTINGINHOUSE from "./assets/SITTING-IN-HOUSE.jpg";
+import Bedroom from "./assets/Bedroom.jpg";
+import Red from "./assets/Red.jpg";
+import Sunset from "./assets/Sunset.jpg";
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 interface CounterProps {
@@ -116,6 +120,8 @@ export default function Portfolio() {
   const [activeNiche, setActiveNiche] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
   const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
+
+  const images = [ICE_CREAME, SITTINGINHOUSE, Sunset, Bedroom, Red];
 
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth <= 768);
@@ -543,7 +549,41 @@ export default function Portfolio() {
             </motion.div>
           </div>
 
-          {/* Photo collage */}
+          {/*this is just a comment*/}
+          <div
+            style={{
+              width: "100%",
+              maxWidth: 400,
+              height: isMobile ? 350 : 500,
+              margin: "0 auto",
+            }}
+          >
+            <Stack
+              randomRotation={false}
+              sensitivity={100}
+              sendToBackOnClick={true}
+              autoplay={false}
+              pauseOnHover={false}
+              cards={images.map((src, i) => (
+                <img
+                  key={i}
+                  src={src}
+                  alt={`card-${i + 1}`}
+                  draggable={false}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    pointerEvents: "none",
+                    userSelect: "none",
+                    WebkitUserSelect: "none",
+                  }}
+                />
+              ))}
+            />
+          </div>
+
+          {/* Photo collage
           <motion.div
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -612,7 +652,7 @@ export default function Portfolio() {
                 300K+ views
               </p>
             </div>
-          </motion.div>
+          </motion.div> */}
         </div>
       </section>
 
