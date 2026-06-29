@@ -102,7 +102,7 @@ const REELS: Reel[] = [
     title: "Skin Care",
     cat: "Beauty Products",
     url: "/videos/Moody.mp4",
-    views: "4K",
+    views: "8K",
   },
 ];
 
@@ -554,7 +554,7 @@ export default function Portfolio() {
             style={{
               width: "100%",
               maxWidth: 400,
-              height: isMobile ? 350 : 500,
+              height: isMobile ? 400 : 500,
               margin: "0 auto",
             }}
           >
@@ -649,7 +649,7 @@ export default function Portfolio() {
                 Latest reel
               </p>
               <p className="serif" style={{ fontSize: 20 }}>
-                300K+ views
+                500K+ views
               </p>
             </div>
           </motion.div> */}
@@ -676,7 +676,7 @@ export default function Portfolio() {
           {[
             { n: 3, sfx: "K", label: "Followers" },
             { n: 10, sfx: "+", label: "Brand Deals" },
-            { n: 300, sfx: "K+", label: "Total Views" },
+            { n: 500, sfx: "K+", label: "Total Views" },
             { n: 99, sfx: "%", label: "Client Retention" },
           ].map((s, i) => (
             <div
